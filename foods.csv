@@ -1,0 +1,32 @@
+name,category,moisture,fat,acidity,respiration,storage
+Rice,Cereal,low,low,neutral,none,ambient
+Potato chips,Snack,low,high,neutral,none,ambient
+Milk powder,Dairy,low,medium,neutral,none,ambient
+Groundnut oil,Oil,low,high,neutral,none,ambient
+Tomato,Vegetable,high,low,acidic,medium,cool
+Wheat flour,Cereal,low,low,neutral,none,ambient
+Toor dal,Pulse,low,low,neutral,none,ambient
+Breakfast cereal,Cereal,low,low,neutral,none,ambient
+Biscuits,Bakery,low,medium,neutral,none,ambient
+Bread,Bakery,medium,low,neutral,none,ambient
+Cake,Bakery,medium,medium,neutral,none,ambient
+Roasted peanuts,Snack,low,high,neutral,none,ambient
+Pasteurised milk,Dairy,high,low,neutral,none,chilled
+Paneer,Dairy,high,medium,neutral,none,chilled
+Curd,Dairy,high,low,acidic,none,chilled
+Ghee,Oil,low,high,neutral,none,ambient
+Chilli powder,Spice,low,low,neutral,none,ambient
+Turmeric powder,Spice,low,low,neutral,none,ambient
+Banana,Fruit,high,low,neutral,medium,cool
+Mango,Fruit,high,low,acidic,medium,cool
+Apple,Fruit,high,low,acidic,medium,cool
+Guava,Fruit,high,low,acidic,medium,cool
+Carrot,Vegetable,high,low,neutral,medium,cool
+Beans,Vegetable,high,low,neutral,high,cool
+Spinach,Vegetable,high,low,neutral,high,cool
+Mushroom,Vegetable,high,low,neutral,high,cool
+Fresh chicken,Meat,high,low,neutral,none,chilled
+Fresh fish,Fish,high,medium,neutral,none,chilled
+Coffee powder,Beverage,low,low,neutral,none,ambient
+Fruit juice,Beverage,high,low,acidic,none,chilled
+Pickle,Processed,high,medium,acidic,none,ambient
